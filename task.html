@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Задание</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<div><b>🧩 Задание</b></div>
+</nav>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Ваше задание</h2>
+
+<div id="programmer" style="display:none">
+<p>Исправьте код:</p>
+<pre>for i in range(5 print(i)</pre>
+
+<input id="a1">
+<button onclick="checkAnswer(')', 'a1')">Проверить</button>
+</div>
+
+<div id="security" style="display:none">
+<p>Расшифруйте:</p>
+<pre>IFMMP</pre>
+
+<input id="a2">
+<button onclick="checkAnswer('hello', 'a2')">Проверить</button>
+</div>
+
+<div id="web" style="display:none">
+<p>Ошибка в HTML:</p>
+<pre>&lt;h1&gt;Привет&lt;/h2&gt;</pre>
+
+<input id="a3">
+<button onclick="checkAnswer('h1', 'a3')">Проверить</button>
+</div>
+
+<div id="analyst" style="display:none">
+<p>Среднее: 2,4,6,8</p>
+
+<input id="a4">
+<button onclick="checkAnswer('5', 'a4')">Проверить</button>
+</div>
+
+<p id="msg"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+document.getElementById(getRole()).style.display = "block";
+</script>
+
+</body>
+</html>
